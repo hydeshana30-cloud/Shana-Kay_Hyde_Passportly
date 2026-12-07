@@ -45,7 +45,7 @@ export default {
 
   methods: {
     getDestinations() {
-    fetch('http://localhost:3000/api/destinations')
+    fetch('https://passportly-backend.onrender.com/api/destinations')
     .then(response => response.json())
     .then(data => {
       this.destinations = data
