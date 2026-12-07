@@ -122,7 +122,7 @@ if (process.env.PORT){
     PORT = process.env.PORT;
 }
 
-app.listen(3000, () => { //start the server 
+app.listen(PORT, () => { //start the server 
     console.log(`The server is running on port ${PORT}`);
     console.log(`API link: http://localhost:${PORT}/api`);
 });
